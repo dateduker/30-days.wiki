@@ -12,5 +12,8 @@
 11. [Best Time to Buy and Sell Stock](https://github.com/dateduker/30-days/blob/main/1-Best-Time-to-Buy-and-Sell-Stock.md)
 12. [Rotate Matrix](https://github.com/dateduker/30-days/blob/main/1-Rotate-matrix.md)
 
+### 2. Math
+1. [Search in 2D matrix](https://github.com/dateduker/30-days/blob/main/2-search-in-2D-matrix.md)
+
 
 
