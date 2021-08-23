@@ -10,6 +10,7 @@
 9. [Next permutation](https://github.com/dateduker/30-days/blob/main/1-next-permutation.md)
 10. [Count inversions](https://github.com/dateduker/30-days/blob/main/1-count-inversions.md)
 11. [Best Time to Buy and Sell Stock](https://github.com/dateduker/30-days/blob/main/1-Best-Time-to-Buy-and-Sell-Stock.md)
+12. [Rotate Matrix](https://github.com/dateduker/30-days/blob/main/1-Rotate-matrix.md)
 
 
 
