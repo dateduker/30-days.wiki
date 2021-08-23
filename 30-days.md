@@ -4,6 +4,7 @@
 3. [Merge two sorted Arrays without extra space](https://github.com/dateduker/30-days/blob/main/1-merge-two-sorted-arrays.md) | [GFG](https://www.geeksforgeeks.org/efficiently-merging-two-sorted-arrays-with-o1-extra-space/)
 4. [Max subarray sum](https://github.com/dateduker/30-days/blob/main/1-Max-subarray-sum.md)
 5. [Merge intervals](https://github.com/dateduker/30-days/blob/main/1-Merge-intervals.md) 
+6. [Find the Duplicate Number](https://github.com/dateduker/30-days/blob/main/1-Find-the-Duplicate-Number.md)
 
 
 
