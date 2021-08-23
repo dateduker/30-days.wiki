@@ -1,0 +1,5 @@
+### Arrays
+1. [Sort 0s 1s 2s](https://github.com/dateduker/30-days/blob/main/1-Sort-an-array-of-0s-1s-2s.md) | [GFG](https://www.geeksforgeeks.org/sort-an-array-of-0s-1s-and-2s/)
+2. [Repeat and missing number](https://github.com/dateduker/30-days/blob/main/1-find-a-repeating-and-a-missing-number.md)
+3. [Merge two sorted Arrays without extra space](https://github.com/dateduker/30-days/blob/main/1-merge-two-sorted-arrays.md) | [GFG](https://www.geeksforgeeks.org/efficiently-merging-two-sorted-arrays-with-o1-extra-space/)
+
