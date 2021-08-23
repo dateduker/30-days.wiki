@@ -6,8 +6,9 @@
 5. [Merge intervals](https://github.com/dateduker/30-days/blob/main/1-Merge-intervals.md) 
 6. [Find the Duplicate Number](https://github.com/dateduker/30-days/blob/main/1-Find-the-Duplicate-Number.md)
 7. [Set matrix zeroes](https://github.com/dateduker/30-days/blob/main/1-set-matrix-zeros.md)
-9. [Pascal's triangle](https://github.com/dateduker/30-days/blob/main/1-pascals-triangle.md)
-10. [Next permutation](https://github.com/dateduker/30-days/blob/main/1-next-permutation.md)
+8. [Pascal's triangle](https://github.com/dateduker/30-days/blob/main/1-pascals-triangle.md)
+9. [Next permutation](https://github.com/dateduker/30-days/blob/main/1-next-permutation.md)
+10. [Count inversions](https://github.com/dateduker/30-days/blob/main/1-count-inversions.md)
 
 
 
