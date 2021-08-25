@@ -1,4 +1,6 @@
 ### Heap (max)
+https://gist.github.com/sudhanshuptl/d86da25da46aa3d060e7be876bbdb343
+
 * Building heap from array. Does not support insertion or deletion 
 ```
 Time Complexity: Heapify a single node takes O(log N) time complexity where N is the total number of Nodes. Therefore, building the entire Heap will 
