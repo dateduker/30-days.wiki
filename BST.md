@@ -1,3 +1,4 @@
+### BST
 1. There must be no duplicate nodes. 
 2. The right subtree of a node contains only nodes with keys greater than the node’s key.
 3. The left subtree of a node contains only nodes with keys lesser than the node’s key.
