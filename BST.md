@@ -2,6 +2,29 @@
 2. The right subtree of a node contains only nodes with keys greater than the node’s key.
 3. The left subtree of a node contains only nodes with keys lesser than the node’s key.
 4. The left and right subtree each must also be a binary search tree. 
+
+Advantages of BST over Hash Table https://www.geeksforgeeks.org/advantages-of-bst-over-hash-table/
+
+*  Order statistics https://www.geeksforgeeks.org/find-k-th-smallest-element-in-bst-order-statistics-in-bst/
+```
+// Return the Kth smallest element in the given BST 
+    int KthSmallestElement(Node *root, int& k)
+    {
+        if(!root) return -1;
+        int l = KthSmallestElement(root->left, k);
+        if(l!=-1) return l;
+        
+        
+        if(k==1) return root->data;
+        k--;
+        
+        int r = KthSmallestElement(root->right, k);
+        
+        return r;
+    }
+```
+*  Finding closest lower and greater elements https://www.geeksforgeeks.org/floor-and-ceil-from-a-bst/
+*  Range queries https://www.geeksforgeeks.org/print-bst-keys-in-the-given-range/
 #### Search T: O(logn)
 ```
 struct node* search(struct node* root, int key)
