@@ -128,6 +128,14 @@ struct node* deleteNode(struct node* root, int key)
 
 ### AVL Tree
 ```
+     y                               x
+    / \     Right Rotation          /  \
+   x   T3   - - - - - - - >        T1   y 
+  / \       < - - - - - - -            / \
+ T1  T2     Left Rotation            T2  T3
+```
+
+```
 #include <bits/stdc++.h>
 
 using namespace std;
@@ -138,6 +146,15 @@ struct Node{
     struct Node *left, *right;
 };
 #define node struct Node
+node* newNode(int key){
+    node* tmp = (node*)malloc(sizeof(node));
+    tmp->val = key;
+    tmp->left = tmp -> right = NULL;
+    tmp->height = 1;
+    return tmp;
+}
+```
+```
 int height(node *root){
     if(!root) return 0;
     return root->height;
@@ -146,13 +163,8 @@ int height(node *root){
 int getBalance(node *root){
     return height(root->left) - height(root->right);
 }
-node* newNode(int key){
-    node* tmp = (node*)malloc(sizeof(node));
-    tmp->val = key;
-    tmp->left = tmp -> right = NULL;
-    tmp->height = 1;
-    return tmp;
-}
+```
+```
 node* rightRotate(node* y){
     node* x = y->left;
     node* t2 = x->right;
