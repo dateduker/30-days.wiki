@@ -146,6 +146,7 @@ struct Node{
     struct Node *left, *right;
 };
 #define node struct Node
+
 node* newNode(int key){
     node* tmp = (node*)malloc(sizeof(node));
     tmp->val = key;
@@ -189,6 +190,8 @@ node* leftRotate(node* x){
     
     return y;
 }
+```
+```
 node* insert(node *root, int key){
     if(!root) return newNode(key);
     
@@ -224,7 +227,8 @@ node* insert(node *root, int key){
     }
     return root;
 }
-
+```
+```
 void preOrder(node *root)
 {
     if(root != NULL)
@@ -234,7 +238,8 @@ void preOrder(node *root)
         preOrder(root->right);
     }
 }
-
+```
+```
 int main()
 {
     node *root = NULL;
