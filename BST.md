@@ -44,6 +44,7 @@ struct node* insert(struct node* node, int key)
 ```
 
 #### Deletion T: O(logn)
+* Inorder successor is not always leaf node
 ```
 struct node* minValueNode(struct node* node)
 {
