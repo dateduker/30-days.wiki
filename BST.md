@@ -124,3 +124,114 @@ struct node* deleteNode(struct node* root, int key)
     return root;
 }
 ```
+
+### AVL Tree
+```
+#include <bits/stdc++.h>
+
+using namespace std;
+
+struct Node{
+    int val;
+    int height;
+    struct Node *left, *right;
+};
+#define node struct Node
+int height(node *root){
+    if(!root) return 0;
+    return root->height;
+}
+
+int getBalance(node *root){
+    return height(root->left) - height(root->right);
+}
+node* newNode(int key){
+    node* tmp = (node*)malloc(sizeof(node));
+    tmp->val = key;
+    tmp->left = tmp -> right = NULL;
+    tmp->height = 1;
+    return tmp;
+}
+node* rightRotate(node* y){
+    node* x = y->left;
+    node* t2 = x->right;
+    
+    x->right = y;
+    y->left = t2;
+    
+    y->height = max(height(y->left), height(y->right))+1;
+    x->height = max(height(x->left), height(x->right))+1;
+    
+    return x;
+}
+node* leftRotate(node* x){
+    node* y = x->right;
+    node* t2 = y->left;
+    
+    y->left = x;
+    x->right = t2;
+    
+    x->height = max(height(x->left), height(x->right))+1;
+    y->height = max(height(y->left), height(y->right))+1;
+    
+    return y;
+}
+node* insert(node *root, int key){
+    if(!root) return newNode(key);
+    
+    if(root->val < key){
+        root->right = insert(root->right, key);
+    }
+    else if(key < root->val){
+        root->left = insert(root->left, key);
+    }
+    else 
+        return root;
+    
+    int bal = getBalance(root);
+    
+    //LL
+    if(bal > 1 && key < root->left->val){
+        return rightRotate(root);
+    }
+    //LR
+    if(bal > 1 && key > root->left->val){
+        root->left = leftRotate(root->left);
+        return rightRotate(root);
+    }
+    
+    //RR
+    if(bal < -1 && key > root->right->val){
+        return leftRotate(root);
+    }
+    //RL
+    if(bal < -1 && key < root->right->val){
+        root->right = rightRotate(root->right);
+        return leftRotate(root);
+    }
+    return root;
+}
+
+void preOrder(node *root)
+{
+    if(root != NULL)
+    {
+        printf("%d ", root->val);
+        preOrder(root->left);
+        preOrder(root->right);
+    }
+}
+
+int main()
+{
+    node *root = NULL;
+    root = insert(root, 10);
+    root = insert(root, 20);
+    root = insert(root, 30);
+    root = insert(root, 40);
+    root = insert(root, 50);
+    root = insert(root, 25);
+    preOrder(root);
+    return 0;
+}
+```
