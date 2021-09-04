@@ -100,7 +100,7 @@ int main()
 
 ```
 
-### Array implementation of stack
+### Stack using array
 ```
 int stack[100];
 int top = -1;
@@ -128,7 +128,7 @@ int top(){
 }
 ```
 
-### Array implementation of queue in C
+### Queue using Array in C
 ```
 int Queue[100];
 int rear = -1, front = -1, capacity = 100;
@@ -164,7 +164,7 @@ int front(){
     return Queue[front];
 }
 ```
-### Array implementation of queue in C++
+### Queue using Array in C++
 ```
 // C++ program to implement a queue using an array
 #include <bits/stdc++.h>
@@ -290,7 +290,7 @@ int main(void)
 }
 ```
 
-### Linked list based implementation of queue
+###  Queue using Linked list
 ```
 // A C program to demonstrate linked list based implementation of queue
 #include <stdio.h>
